@@ -1,0 +1,8 @@
+.git
+target
+.env
+.env.local
+*.log
+logs
+uploads
+HELP.md
